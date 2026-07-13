@@ -1,0 +1,360 @@
+
+NOTE: Option OBS changed to 100.
+NOTE: Library RAWR uses 1 concatenated paths.
+NOTE: Library TFLDATA uses 1 concatenated paths.
+NOTE: DATA rawr.ds_elig
+
+
+NOTE: Wrote rawr.ds_elig (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.ex
+
+
+NOTE: Wrote rawr.ex (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.dm
+
+
+NOTE: Wrote rawr.dm (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.dov
+
+
+NOTE: Wrote rawr.dov (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.bridge
+
+
+NOTE: Wrote rawr.bridge (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.mh_ca
+
+
+NOTE: Wrote rawr.mh_ca (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.ex_chemo
+
+
+NOTE: Wrote rawr.ex_chemo (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.ds_eot
+
+
+NOTE: Wrote rawr.ds_eot (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.dd
+
+
+NOTE: Wrote rawr.dd (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rawr.leuka
+
+
+NOTE: Wrote rawr.leuka (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA naive
+
+
+NOTE: Read 3 rows from rawr.ds_elig.
+NOTE: Wrote naive (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 2 rows from .
+NOTE: Wrote  (2 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ex1
+
+
+NOTE: Read 2 rows from naive.
+NOTE: Wrote ex1 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ex9
+
+
+NOTE: Read 2 rows from ex1.
+NOTE: Wrote ex9 (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 2 rows from .
+NOTE: Wrote  (2 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ex_add
+
+
+NOTE: Wrote ex_add (9 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ex
+
+
+NOTE: Read 2 rows from ex9.
+NOTE: Read 11 rows from ex_add.
+NOTE: Wrote ex (11 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 11 rows from .
+NOTE: Wrote  (11 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ex3
+
+
+NOTE: Read 11 rows from rawr.ex.
+NOTE: Wrote ex3 (11 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 11 rows from .
+NOTE: Wrote  (11 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA safety
+
+NOTE: Stream 1 processed 11 rows, max BY-group size: 2 (O(1) memory verified)
+NOTE: Stream 2 processed 11 rows, max BY-group size: 2 (O(1) memory verified)
+
+NOTE: Wrote safety (11 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demo1
+
+
+NOTE: Read 3 rows from rawr.dm.
+NOTE: Wrote demo1 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 3 rows from .
+NOTE: Wrote  (3 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA dov
+
+
+NOTE: Read 3 rows from rawr.dov.
+NOTE: Wrote dov (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 3 rows from .
+NOTE: Wrote  (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA demo
+
+NOTE: Stream 1 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote demo (3 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dm
+
+
+NOTE: Read 3 rows from demo.
+NOTE: Wrote dm (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 3 rows from .
+NOTE: Wrote  (3 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA bridge
+
+
+NOTE: Read 2 rows from rawr.bridge.
+NOTE: Wrote bridge (2 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 2 rows from .
+NOTE: Wrote  (2 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ft_bridge
+
+
+NOTE: Read 2 rows from bridge.
+NOTE: Wrote ft_bridge (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=bridge
+
+NOTE: Read 2 rows from bridge.
+NOTE: Wrote bridge (2 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ed_bridge
+
+
+NOTE: Read 2 rows from bridge.
+NOTE: Wrote ed_bridge (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA bridge_c
+
+NOTE: Stream 1 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote bridge_c (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA disease
+
+
+NOTE: Read 3 rows from rawr.mh_ca.
+NOTE: Wrote disease (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 3 rows from .
+NOTE: Wrote  (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ldc
+
+
+NOTE: Read 3 rows from rawr.ex_chemo.
+NOTE: Wrote ldc (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ldc
+
+NOTE: Read 3 rows from ldc.
+NOTE: Wrote ldc (3 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA ldc_start
+
+
+NOTE: Read 3 rows from ldc.
+NOTE: Wrote ldc_start (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ldc_end
+
+
+NOTE: Read 3 rows from ldc.
+NOTE: Wrote ldc_end (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ldc_c
+
+NOTE: Stream 1 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote ldc_c (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 2 rows from .
+NOTE: Wrote  (2 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA eot
+
+
+NOTE: Read 2 rows from rawr.ds_eot.
+NOTE: Wrote eot (2 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 2 rows from .
+NOTE: Wrote  (2 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA death
+
+
+NOTE: Read 1 rows from rawr.dd.
+NOTE: Wrote death (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 1 rows from .
+NOTE: Wrote  (1 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA leuka
+
+
+NOTE: Read 3 rows from rawr.leuka.
+NOTE: Wrote leuka (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=
+
+NOTE: Read 3 rows from .
+NOTE: Wrote  (3 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA all
+
+NOTE: Stream 1 processed 11 rows, max BY-group size: 2 (O(1) memory verified)
+NOTE: Stream 2 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 4 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 5 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 6 processed 2 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 7 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 8 processed 3 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote all (5 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tfldata.listing1
+
+
+NOTE: Read 5 rows from all.
+NOTE: Wrote tfldata.listing1 (5 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

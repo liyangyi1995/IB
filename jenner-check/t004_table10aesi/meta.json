@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_table10aesi",
+  "source_file": "table10aesi.sas",
+  "source_blob_sha": "ede1226257bcbf3e1cdc46e908ea94d88690fcdb",
+  "source_commit": "fc49511a9c27345c66ce8b3a6946da789a3c796d",
+  "notes": "ASH QC AESI Table 10: filters AEs to CRS / ICANS within the post-treatment window, takes the worst-grade event per subject via first./last., appends an 'any grade' (grade=9) row, and produces grade-grouped counts per treatment with PROC SQL count(distinct subject) group by AETERM_PT, grade. rawr/tfldata redirected to WORK; mock raw datasets supply the read columns (AETERM_PT casing matched to this program) with subjects matching the ex_add roster."
+}
