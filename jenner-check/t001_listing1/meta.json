@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_listing1",
+  "source_file": "listing1.sas",
+  "source_blob_sha": "b83960c8591e92b6f45beb4a283d3de6da47adeb",
+  "source_commit": "fc49511a9c27345c66ce8b3a6946da789a3c796d",
+  "notes": "ASH QC listing: builds a per-subject safety listing by merging eligibility, exposure, demographics (age via yrdif/datepart), bridging therapy (first./last.), disease classification, LDC dates, EOT/death/leukapheresis. rawr/tfldata librefs redirected to WORK; small mock raw datasets supply the read columns."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_t_dm",
+  "source_file": "t_dm.sas",
+  "source_blob_sha": "d40bd800702d7cdbc573f390a494cd4e43a87aff",
+  "source_commit": "fc49511a9c27345c66ce8b3a6946da789a3c796d",
+  "notes": "ASH QC demographics table: PROC FORMAT value maps, %md1 (PROC MEANS -> N/Mean/SD/Median/Min/Max) for age and LVEF, %md2 (PROC FREQ with %do loop) for age group/sex/race/ethnicity/ECOG, PROC TRANSPOSE assembly. rawr/tfldata redirected to WORK; mock raw datasets supply the read columns."
+}

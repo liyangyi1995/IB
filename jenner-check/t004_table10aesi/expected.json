@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-13T08:04:36Z",
+  "_captured_run_id": "r_f5c01023247c4654a789d2995ede92d4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote anal2 (12 rows, 19 columns).",
+    "NOTE: Table aesi created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

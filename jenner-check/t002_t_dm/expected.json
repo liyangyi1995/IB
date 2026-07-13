@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-13T07:52:01Z",
+  "_captured_run_id": "r_310e14c2bda842388b45f055fc7209ea",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote tfldata.t_dm (23 rows, 5 columns).",
+    "NOTE: Wrote final (23 rows, 7 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

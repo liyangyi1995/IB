@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_t_aesi",
+  "source_file": "t_aesi.sas",
+  "source_blob_sha": "1e60c4dd345b71be0bb810cc360bc2931ba0730f",
+  "source_commit": "fc49511a9c27345c66ce8b3a6946da789a3c796d",
+  "notes": "ASH QC AESI table (CRS/ICANS): filters AEs to Cytokine Release Syndrome / ICANS within the [treatment start, +90d] window, derives onset and resolution day intervals via first./last. by subject, and summarizes them with %md1 (PROC MEANS producing N/Mean(SD)/Median/Q1,Q3/Min,Max via PROC TRANSPOSE). rawr/tfldata redirected to WORK; mock raw datasets supply the read columns with subjects matching the program's ex_add roster."
+}
